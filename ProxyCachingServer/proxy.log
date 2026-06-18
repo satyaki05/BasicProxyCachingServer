@@ -1,0 +1,5 @@
+[2026-06-18 21:25:00] [pool-1-thread-1] CACHE MISS    http://example.com/
+[2026-06-18 21:25:01] [pool-1-thread-1] CACHED        http://example.com/
+[2026-06-18 21:25:04] [pool-1-thread-2] CACHE HIT     http://example.com/
+[2026-06-18 21:25:26] [pool-1-thread-3] CACHE MISS    http://wikipedia.org/
+[2026-06-18 21:25:27] [pool-1-thread-3] CACHED        http://wikipedia.org/
